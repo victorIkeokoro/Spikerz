@@ -69,3 +69,12 @@ Generated from the health-check history and audit trail by `qa-accounts report a
   - TT-002 - Simulated: Runbook response when a restriction lasts more than 48h: retire the account with `account retire TT-002` and request a standby TikTok test account. Not carried out. _(by scenario-script)_
   - FB-002 - Simulated: Runbook response to ASSET_MISSING: check whether the Page was unlinked or the connected user lost access. Not carried out; issue left open. _(by scenario-script)_
 
+## Day 6 - 2026-11-28
+
+- Check type: live-clock run · 15 accounts checked · 15 healthy, 0 warning, 0 failing.
+- Changes since previous check:
+  - **FB-002** cleared `ASSET_MISSING`
+  - **TT-002** cleared `ACCOUNT_RESTRICTED`
+  - **TT-002** account status restricted -> active
+- Actions recorded ("Simulated:" = runbook response, not carried out): none.
+
