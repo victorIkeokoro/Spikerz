@@ -1,0 +1,409 @@
+{
+  "day": "2026-12-09",
+  "generated_at": "2026-12-09T23:14:32.204Z",
+  "totals": {
+    "accounts": 15,
+    "healthy": 15,
+    "warning": 0,
+    "failing": 0,
+    "not_checked": 0
+  },
+  "not_checked": [],
+  "alerts": [],
+  "results": [
+    {
+      "id": 226,
+      "account_id": "FB-001",
+      "checked_at": "2026-12-09T23:14:32.197Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "profile:mock-fb-qa-user-01"
+      ],
+      "permissions": [
+        "public_profile",
+        "pages_show_list"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 1,
+      "run_mode": "live",
+      "platform": "Facebook",
+      "health": "healthy"
+    },
+    {
+      "id": 227,
+      "account_id": "FB-002",
+      "checked_at": "2026-12-09T23:14:32.198Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "page:Mock QA Page A"
+      ],
+      "permissions": [
+        "pages_show_list",
+        "pages_read_engagement",
+        "pages_manage_posts",
+        "pages_manage_engagement"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "Facebook",
+      "health": "healthy"
+    },
+    {
+      "id": 228,
+      "account_id": "FB-003",
+      "checked_at": "2026-12-09T23:14:32.198Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "page:Mock QA Page B"
+      ],
+      "permissions": [
+        "pages_show_list",
+        "pages_read_engagement",
+        "pages_manage_posts",
+        "pages_manage_engagement"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "Facebook",
+      "health": "healthy"
+    },
+    {
+      "id": 229,
+      "account_id": "IG-001",
+      "checked_at": "2026-12-09T23:14:32.198Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "ig:mock_qa_business_01",
+        "page:Mock QA Page A"
+      ],
+      "permissions": [
+        "instagram_basic",
+        "instagram_manage_comments",
+        "instagram_content_publish"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "Instagram",
+      "health": "healthy"
+    },
+    {
+      "id": 230,
+      "account_id": "IG-002",
+      "checked_at": "2026-12-09T23:14:32.198Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "ig:mock_qa_creator_01"
+      ],
+      "permissions": [
+        "instagram_basic",
+        "instagram_manage_comments"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "Instagram",
+      "health": "healthy"
+    },
+    {
+      "id": 231,
+      "account_id": "IG-003",
+      "checked_at": "2026-12-09T23:14:32.199Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "ig:mock_qa_business_02",
+        "page:Mock QA Page B"
+      ],
+      "permissions": [
+        "instagram_basic",
+        "instagram_manage_comments",
+        "instagram_content_publish"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "Instagram",
+      "health": "healthy"
+    },
+    {
+      "id": 232,
+      "account_id": "LI-001",
+      "checked_at": "2026-12-09T23:14:32.199Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "profile:mock-li-qa-member-01"
+      ],
+      "permissions": [
+        "r_basicprofile",
+        "w_member_social"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "LinkedIn",
+      "health": "healthy"
+    },
+    {
+      "id": 233,
+      "account_id": "LI-002",
+      "checked_at": "2026-12-09T23:14:32.199Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "page:Mock QA Company Page A"
+      ],
+      "permissions": [
+        "r_organization_social",
+        "w_organization_social",
+        "rw_organization_admin"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "LinkedIn",
+      "health": "healthy"
+    },
+    {
+      "id": 234,
+      "account_id": "LI-003",
+      "checked_at": "2026-12-09T23:14:32.199Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "page:Mock QA Company Page B"
+      ],
+      "permissions": [
+        "r_organization_social",
+        "w_organization_social",
+        "rw_organization_admin"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "LinkedIn",
+      "health": "healthy"
+    },
+    {
+      "id": 235,
+      "account_id": "TT-001",
+      "checked_at": "2026-12-09T23:14:32.199Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "tiktok:mock_qa_brand_01"
+      ],
+      "permissions": [
+        "user.info.basic",
+        "video.list",
+        "comment.list"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "TikTok",
+      "health": "healthy"
+    },
+    {
+      "id": 236,
+      "account_id": "TT-002",
+      "checked_at": "2026-12-09T23:14:32.200Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "tiktok:mock_qa_creator_01"
+      ],
+      "permissions": [
+        "user.info.basic",
+        "video.list",
+        "comment.list"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "TikTok",
+      "health": "healthy"
+    },
+    {
+      "id": 237,
+      "account_id": "TT-003",
+      "checked_at": "2026-12-09T23:14:32.200Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "tiktok:mock_qa_brand_02"
+      ],
+      "permissions": [
+        "user.info.basic",
+        "video.list",
+        "comment.list"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "TikTok",
+      "health": "healthy"
+    },
+    {
+      "id": 238,
+      "account_id": "X-001",
+      "checked_at": "2026-12-09T23:14:32.200Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "x:mock_qa_handle_01"
+      ],
+      "permissions": [
+        "tweet.read",
+        "users.read",
+        "offline.access"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "X",
+      "health": "healthy"
+    },
+    {
+      "id": 239,
+      "account_id": "X-002",
+      "checked_at": "2026-12-09T23:14:32.200Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "x:mock_qa_handle_02"
+      ],
+      "permissions": [
+        "tweet.read",
+        "tweet.write",
+        "users.read",
+        "offline.access"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "X",
+      "health": "healthy"
+    },
+    {
+      "id": 240,
+      "account_id": "X-003",
+      "checked_at": "2026-12-09T23:14:32.200Z",
+      "check_day": "2026-12-09",
+      "account_status": "active",
+      "connection_status": "connected",
+      "token_valid": true,
+      "token_expires_at": "2027-01-22T00:00:00.000Z",
+      "connected_assets": [
+        "x:mock_qa_brand_01"
+      ],
+      "permissions": [
+        "tweet.read",
+        "tweet.write",
+        "users.read",
+        "dm.read",
+        "offline.access"
+      ],
+      "healthy": true,
+      "anomalies": [],
+      "message": "OK",
+      "attempts": 1,
+      "latency_ms": 0,
+      "run_mode": "live",
+      "platform": "X",
+      "health": "healthy"
+    }
+  ]
+}
