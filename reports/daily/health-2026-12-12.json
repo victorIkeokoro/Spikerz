@@ -1,6 +1,6 @@
 {
   "day": "2026-12-12",
-  "generated_at": "2026-12-12T01:18:30.762Z",
+  "generated_at": "2026-12-12T23:51:17.186Z",
   "totals": {
     "accounts": 15,
     "healthy": 15,
@@ -14,7 +14,7 @@
     {
       "id": 256,
       "account_id": "FB-001",
-      "checked_at": "2026-12-12T01:18:30.755Z",
+      "checked_at": "2026-12-12T23:51:17.180Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -39,7 +39,7 @@
     {
       "id": 257,
       "account_id": "FB-002",
-      "checked_at": "2026-12-12T01:18:30.756Z",
+      "checked_at": "2026-12-12T23:51:17.181Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -66,7 +66,7 @@
     {
       "id": 258,
       "account_id": "FB-003",
-      "checked_at": "2026-12-12T01:18:30.756Z",
+      "checked_at": "2026-12-12T23:51:17.181Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -93,7 +93,7 @@
     {
       "id": 259,
       "account_id": "IG-001",
-      "checked_at": "2026-12-12T01:18:30.757Z",
+      "checked_at": "2026-12-12T23:51:17.181Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -120,7 +120,7 @@
     {
       "id": 260,
       "account_id": "IG-002",
-      "checked_at": "2026-12-12T01:18:30.757Z",
+      "checked_at": "2026-12-12T23:51:17.181Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -145,7 +145,7 @@
     {
       "id": 261,
       "account_id": "IG-003",
-      "checked_at": "2026-12-12T01:18:30.757Z",
+      "checked_at": "2026-12-12T23:51:17.182Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -164,7 +164,7 @@
       "anomalies": [],
       "message": "OK",
       "attempts": 1,
-      "latency_ms": 0,
+      "latency_ms": 1,
       "run_mode": "live",
       "platform": "Instagram",
       "health": "healthy"
@@ -172,7 +172,7 @@
     {
       "id": 262,
       "account_id": "LI-001",
-      "checked_at": "2026-12-12T01:18:30.757Z",
+      "checked_at": "2026-12-12T23:51:17.182Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -197,7 +197,7 @@
     {
       "id": 263,
       "account_id": "LI-002",
-      "checked_at": "2026-12-12T01:18:30.757Z",
+      "checked_at": "2026-12-12T23:51:17.182Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -223,7 +223,7 @@
     {
       "id": 264,
       "account_id": "LI-003",
-      "checked_at": "2026-12-12T01:18:30.757Z",
+      "checked_at": "2026-12-12T23:51:17.182Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -249,7 +249,7 @@
     {
       "id": 265,
       "account_id": "TT-001",
-      "checked_at": "2026-12-12T01:18:30.758Z",
+      "checked_at": "2026-12-12T23:51:17.182Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -275,7 +275,7 @@
     {
       "id": 266,
       "account_id": "TT-002",
-      "checked_at": "2026-12-12T01:18:30.758Z",
+      "checked_at": "2026-12-12T23:51:17.182Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -301,7 +301,7 @@
     {
       "id": 267,
       "account_id": "TT-003",
-      "checked_at": "2026-12-12T01:18:30.758Z",
+      "checked_at": "2026-12-12T23:51:17.183Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -319,7 +319,7 @@
       "anomalies": [],
       "message": "OK",
       "attempts": 1,
-      "latency_ms": 0,
+      "latency_ms": 1,
       "run_mode": "live",
       "platform": "TikTok",
       "health": "healthy"
@@ -327,7 +327,7 @@
     {
       "id": 268,
       "account_id": "X-001",
-      "checked_at": "2026-12-12T01:18:30.758Z",
+      "checked_at": "2026-12-12T23:51:17.183Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -353,7 +353,7 @@
     {
       "id": 269,
       "account_id": "X-002",
-      "checked_at": "2026-12-12T01:18:30.758Z",
+      "checked_at": "2026-12-12T23:51:17.183Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
@@ -380,7 +380,7 @@
     {
       "id": 270,
       "account_id": "X-003",
-      "checked_at": "2026-12-12T01:18:30.759Z",
+      "checked_at": "2026-12-12T23:51:17.183Z",
       "check_day": "2026-12-12",
       "account_status": "active",
       "connection_status": "connected",
