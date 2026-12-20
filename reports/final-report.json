@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:56:11.212Z",
+  "generated_at": "2026-12-20T14:10:37.598Z",
   "days": [
     "2026-11-23",
     "2026-11-24",
@@ -24,7 +24,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "accounts": [
     {
@@ -42,7 +43,7 @@
         "public_profile",
         "pages_show_list"
       ],
-      "last_health_check": "2026-12-19T13:56:11.206Z",
+      "last_health_check": "2026-12-20T14:10:37.579Z",
       "notes": "Mock profile that administers the two mock Pages",
       "credential_ref_id": "CRED-FB-001"
     },
@@ -63,7 +64,7 @@
         "pages_manage_posts",
         "pages_manage_engagement"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.580Z",
       "notes": "Mock Page - comment moderation flows",
       "credential_ref_id": "CRED-FB-002"
     },
@@ -84,7 +85,7 @@
         "pages_manage_posts",
         "pages_manage_engagement"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.580Z",
       "notes": "Mock Page - permission-change scenarios",
       "credential_ref_id": "CRED-FB-003"
     },
@@ -105,7 +106,7 @@
         "instagram_manage_comments",
         "instagram_content_publish"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.581Z",
       "notes": "Mock business account linked to Mock QA Page A",
       "credential_ref_id": "CRED-IG-001"
     },
@@ -124,7 +125,7 @@
         "instagram_basic",
         "instagram_manage_comments"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.581Z",
       "notes": "Mock creator account",
       "credential_ref_id": "CRED-IG-002"
     },
@@ -145,7 +146,7 @@
         "instagram_manage_comments",
         "instagram_content_publish"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.581Z",
       "notes": "Mock business account linked to Mock QA Page B",
       "credential_ref_id": "CRED-IG-003"
     },
@@ -164,7 +165,7 @@
         "r_basicprofile",
         "w_member_social"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.581Z",
       "notes": "Mock member profile used for personal-post flows",
       "credential_ref_id": "CRED-LI-001"
     },
@@ -184,7 +185,7 @@
         "w_organization_social",
         "rw_organization_admin"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.581Z",
       "notes": "Mock company page - primary LinkedIn page under test",
       "credential_ref_id": "CRED-LI-002"
     },
@@ -204,7 +205,7 @@
         "w_organization_social",
         "rw_organization_admin"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.581Z",
       "notes": "Mock company page - secondary / negative-path testing",
       "credential_ref_id": "CRED-LI-003"
     },
@@ -224,7 +225,7 @@
         "video.list",
         "comment.list"
       ],
-      "last_health_check": "2026-12-19T13:56:11.207Z",
+      "last_health_check": "2026-12-20T14:10:37.582Z",
       "notes": "Mock business account",
       "credential_ref_id": "CRED-TT-001"
     },
@@ -244,7 +245,7 @@
         "video.list",
         "comment.list"
       ],
-      "last_health_check": "2026-12-19T13:56:11.208Z",
+      "last_health_check": "2026-12-20T14:10:37.582Z",
       "notes": "Mock creator account - restriction scenario",
       "credential_ref_id": "CRED-TT-002"
     },
@@ -264,7 +265,7 @@
         "video.list",
         "comment.list"
       ],
-      "last_health_check": "2026-12-19T13:56:11.208Z",
+      "last_health_check": "2026-12-20T14:10:37.582Z",
       "notes": "Mock business account",
       "credential_ref_id": "CRED-TT-003"
     },
@@ -284,7 +285,7 @@
         "users.read",
         "offline.access"
       ],
-      "last_health_check": "2026-12-19T13:56:11.208Z",
+      "last_health_check": "2026-12-20T14:10:37.582Z",
       "notes": "Mock read-only handle",
       "credential_ref_id": "CRED-X-001"
     },
@@ -305,7 +306,7 @@
         "users.read",
         "offline.access"
       ],
-      "last_health_check": "2026-12-19T13:56:11.208Z",
+      "last_health_check": "2026-12-20T14:10:37.582Z",
       "notes": "Mock read/write handle",
       "credential_ref_id": "CRED-X-002"
     },
@@ -327,19 +328,19 @@
         "dm.read",
         "offline.access"
       ],
-      "last_health_check": "2026-12-19T13:56:11.208Z",
+      "last_health_check": "2026-12-20T14:10:37.583Z",
       "notes": "Mock brand handle - rate-limit and token-expiry scenarios",
       "credential_ref_id": "CRED-X-003"
     }
   ],
   "totals": {
     "accounts": 15,
-    "days": 24,
-    "checks": 360,
-    "healthy": 350,
+    "days": 25,
+    "checks": 375,
+    "healthy": 365,
     "warning": 2,
     "failing": 8,
-    "pass_rate_pct": 97.8,
+    "pass_rate_pct": 97.9,
     "issues_open": 0,
     "issues_resolved": 5
   },
@@ -461,6 +462,11 @@
         "failing": 0
       },
       "2026-12-19": {
+        "healthy": 3,
+        "warning": 0,
+        "failing": 0
+      },
+      "2026-12-20": {
         "healthy": 3,
         "warning": 0,
         "failing": 0
@@ -586,6 +592,11 @@
         "healthy": 3,
         "warning": 0,
         "failing": 0
+      },
+      "2026-12-20": {
+        "healthy": 3,
+        "warning": 0,
+        "failing": 0
       }
     },
     "LinkedIn": {
@@ -705,6 +716,11 @@
         "failing": 0
       },
       "2026-12-19": {
+        "healthy": 3,
+        "warning": 0,
+        "failing": 0
+      },
+      "2026-12-20": {
         "healthy": 3,
         "warning": 0,
         "failing": 0
@@ -830,6 +846,11 @@
         "healthy": 3,
         "warning": 0,
         "failing": 0
+      },
+      "2026-12-20": {
+        "healthy": 3,
+        "warning": 0,
+        "failing": 0
       }
     },
     "X": {
@@ -949,6 +970,11 @@
         "failing": 0
       },
       "2026-12-19": {
+        "healthy": 3,
+        "warning": 0,
+        "failing": 0
+      },
+      "2026-12-20": {
         "healthy": 3,
         "warning": 0,
         "failing": 0
@@ -1530,6 +1556,30 @@
         "message": "OK",
         "attempts": 1,
         "latency_ms": 1,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 361,
+        "account_id": "FB-001",
+        "checked_at": "2026-12-20T14:10:37.579Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "profile:mock-fb-qa-user-01"
+        ],
+        "permissions": [
+          "public_profile",
+          "pages_show_list"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
         "run_mode": "live",
         "health": "healthy"
       }
@@ -2158,6 +2208,32 @@
         "latency_ms": 1,
         "run_mode": "live",
         "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 362,
+        "account_id": "FB-002",
+        "checked_at": "2026-12-20T14:10:37.580Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "page:Mock QA Page A"
+        ],
+        "permissions": [
+          "pages_show_list",
+          "pages_read_engagement",
+          "pages_manage_posts",
+          "pages_manage_engagement"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
       }
     },
     "FB-003": {
@@ -2766,6 +2842,32 @@
         "account_id": "FB-003",
         "checked_at": "2026-12-19T13:56:11.207Z",
         "check_day": "2026-12-19",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "page:Mock QA Page B"
+        ],
+        "permissions": [
+          "pages_show_list",
+          "pages_read_engagement",
+          "pages_manage_posts",
+          "pages_manage_engagement"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 363,
+        "account_id": "FB-003",
+        "checked_at": "2026-12-20T14:10:37.580Z",
+        "check_day": "2026-12-20",
         "account_status": "active",
         "connection_status": "connected",
         "token_valid": true,
@@ -3414,6 +3516,32 @@
         "latency_ms": 0,
         "run_mode": "live",
         "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 364,
+        "account_id": "IG-001",
+        "checked_at": "2026-12-20T14:10:37.581Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "ig:mock_qa_business_01",
+          "page:Mock QA Page A"
+        ],
+        "permissions": [
+          "instagram_basic",
+          "instagram_manage_comments",
+          "instagram_content_publish"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
       }
     },
     "IG-002": {
@@ -3974,6 +4102,30 @@
         "account_id": "IG-002",
         "checked_at": "2026-12-19T13:56:11.207Z",
         "check_day": "2026-12-19",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "ig:mock_qa_creator_01"
+        ],
+        "permissions": [
+          "instagram_basic",
+          "instagram_manage_comments"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 365,
+        "account_id": "IG-002",
+        "checked_at": "2026-12-20T14:10:37.581Z",
+        "check_day": "2026-12-20",
         "account_status": "active",
         "connection_status": "connected",
         "token_valid": true,
@@ -4618,6 +4770,32 @@
         "latency_ms": 0,
         "run_mode": "live",
         "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 366,
+        "account_id": "IG-003",
+        "checked_at": "2026-12-20T14:10:37.581Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "ig:mock_qa_business_02",
+          "page:Mock QA Page B"
+        ],
+        "permissions": [
+          "instagram_basic",
+          "instagram_manage_comments",
+          "instagram_content_publish"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
       }
     },
     "LI-001": {
@@ -5178,6 +5356,30 @@
         "account_id": "LI-001",
         "checked_at": "2026-12-19T13:56:11.207Z",
         "check_day": "2026-12-19",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "profile:mock-li-qa-member-01"
+        ],
+        "permissions": [
+          "r_basicprofile",
+          "w_member_social"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 367,
+        "account_id": "LI-001",
+        "checked_at": "2026-12-20T14:10:37.581Z",
+        "check_day": "2026-12-20",
         "account_status": "active",
         "connection_status": "connected",
         "token_valid": true,
@@ -5781,6 +5983,31 @@
         "account_id": "LI-002",
         "checked_at": "2026-12-19T13:56:11.207Z",
         "check_day": "2026-12-19",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "page:Mock QA Company Page A"
+        ],
+        "permissions": [
+          "r_organization_social",
+          "w_organization_social",
+          "rw_organization_admin"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 368,
+        "account_id": "LI-002",
+        "checked_at": "2026-12-20T14:10:37.581Z",
+        "check_day": "2026-12-20",
         "account_status": "active",
         "connection_status": "connected",
         "token_valid": true,
@@ -6404,6 +6631,31 @@
         "latency_ms": 0,
         "run_mode": "live",
         "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 369,
+        "account_id": "LI-003",
+        "checked_at": "2026-12-20T14:10:37.581Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "page:Mock QA Company Page B"
+        ],
+        "permissions": [
+          "r_organization_social",
+          "w_organization_social",
+          "rw_organization_admin"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
       }
     },
     "TT-001": {
@@ -6987,6 +7239,31 @@
         "account_id": "TT-001",
         "checked_at": "2026-12-19T13:56:11.207Z",
         "check_day": "2026-12-19",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "tiktok:mock_qa_brand_01"
+        ],
+        "permissions": [
+          "user.info.basic",
+          "video.list",
+          "comment.list"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 370,
+        "account_id": "TT-001",
+        "checked_at": "2026-12-20T14:10:37.582Z",
+        "check_day": "2026-12-20",
         "account_status": "active",
         "connection_status": "connected",
         "token_valid": true,
@@ -7614,6 +7891,31 @@
         "latency_ms": 0,
         "run_mode": "live",
         "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 371,
+        "account_id": "TT-002",
+        "checked_at": "2026-12-20T14:10:37.582Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "tiktok:mock_qa_creator_01"
+        ],
+        "permissions": [
+          "user.info.basic",
+          "video.list",
+          "comment.list"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
       }
     },
     "TT-003": {
@@ -8216,6 +8518,31 @@
         "latency_ms": 0,
         "run_mode": "live",
         "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 372,
+        "account_id": "TT-003",
+        "checked_at": "2026-12-20T14:10:37.582Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "tiktok:mock_qa_brand_02"
+        ],
+        "permissions": [
+          "user.info.basic",
+          "video.list",
+          "comment.list"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
       }
     },
     "X-001": {
@@ -8799,6 +9126,31 @@
         "account_id": "X-001",
         "checked_at": "2026-12-19T13:56:11.208Z",
         "check_day": "2026-12-19",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "x:mock_qa_handle_01"
+        ],
+        "permissions": [
+          "tweet.read",
+          "users.read",
+          "offline.access"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 373,
+        "account_id": "X-001",
+        "checked_at": "2026-12-20T14:10:37.582Z",
+        "check_day": "2026-12-20",
         "account_status": "active",
         "connection_status": "connected",
         "token_valid": true,
@@ -9424,6 +9776,32 @@
         "account_id": "X-002",
         "checked_at": "2026-12-19T13:56:11.208Z",
         "check_day": "2026-12-19",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "x:mock_qa_handle_02"
+        ],
+        "permissions": [
+          "tweet.read",
+          "tweet.write",
+          "users.read",
+          "offline.access"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 374,
+        "account_id": "X-002",
+        "checked_at": "2026-12-20T14:10:37.582Z",
+        "check_day": "2026-12-20",
         "account_status": "active",
         "connection_status": "connected",
         "token_valid": true,
@@ -10096,6 +10474,33 @@
         "latency_ms": 0,
         "run_mode": "live",
         "health": "healthy"
+      },
+      "2026-12-20": {
+        "id": 375,
+        "account_id": "X-003",
+        "checked_at": "2026-12-20T14:10:37.583Z",
+        "check_day": "2026-12-20",
+        "account_status": "active",
+        "connection_status": "connected",
+        "token_valid": true,
+        "token_expires_at": "2027-01-22T00:00:00.000Z",
+        "connected_assets": [
+          "x:mock_qa_brand_01"
+        ],
+        "permissions": [
+          "tweet.read",
+          "tweet.write",
+          "users.read",
+          "dm.read",
+          "offline.access"
+        ],
+        "healthy": true,
+        "anomalies": [],
+        "message": "OK",
+        "attempts": 1,
+        "latency_ms": 0,
+        "run_mode": "live",
+        "health": "healthy"
       }
     }
   },
@@ -10467,7 +10872,7 @@
       "account_id": "LI-001",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10475,7 +10880,7 @@
       "account_id": "LI-002",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10483,7 +10888,7 @@
       "account_id": "LI-003",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10491,7 +10896,7 @@
       "account_id": "FB-001",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10499,7 +10904,7 @@
       "account_id": "FB-002",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10507,7 +10912,7 @@
       "account_id": "FB-003",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10515,7 +10920,7 @@
       "account_id": "IG-001",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10523,7 +10928,7 @@
       "account_id": "IG-002",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.172Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10531,7 +10936,7 @@
       "account_id": "IG-003",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.173Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10539,7 +10944,7 @@
       "account_id": "TT-001",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.173Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10547,7 +10952,7 @@
       "account_id": "TT-002",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.173Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10555,7 +10960,7 @@
       "account_id": "TT-003",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.892Z",
+      "at": "2026-12-20T14:10:37.173Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10563,7 +10968,7 @@
       "account_id": "X-001",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.893Z",
+      "at": "2026-12-20T14:10:37.173Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10571,7 +10976,7 @@
       "account_id": "X-002",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.893Z",
+      "at": "2026-12-20T14:10:37.173Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10579,7 +10984,7 @@
       "account_id": "X-003",
       "action": "create",
       "actor": "rebuild",
-      "at": "2026-12-19T13:56:10.893Z",
+      "at": "2026-12-20T14:10:37.173Z",
       "detail": "imported from inventory file"
     },
     {
@@ -10587,7 +10992,7 @@
       "account_id": "LI-001",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.893Z",
+      "at": "2026-12-20T14:10:37.174Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10603,7 +11008,7 @@
       "account_id": "LI-002",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.893Z",
+      "at": "2026-12-20T14:10:37.174Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10619,7 +11024,7 @@
       "account_id": "LI-003",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.893Z",
+      "at": "2026-12-20T14:10:37.174Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10635,7 +11040,7 @@
       "account_id": "FB-001",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.893Z",
+      "at": "2026-12-20T14:10:37.174Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10651,7 +11056,7 @@
       "account_id": "FB-002",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.175Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10667,7 +11072,7 @@
       "account_id": "FB-003",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.175Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10683,7 +11088,7 @@
       "account_id": "IG-001",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.175Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10699,7 +11104,7 @@
       "account_id": "IG-002",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.175Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10715,7 +11120,7 @@
       "account_id": "IG-003",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.175Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10731,7 +11136,7 @@
       "account_id": "TT-001",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.175Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10747,7 +11152,7 @@
       "account_id": "TT-002",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.176Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10763,7 +11168,7 @@
       "account_id": "TT-003",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.894Z",
+      "at": "2026-12-20T14:10:37.176Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10779,7 +11184,7 @@
       "account_id": "X-001",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.895Z",
+      "at": "2026-12-20T14:10:37.176Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10795,7 +11200,7 @@
       "account_id": "X-002",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.895Z",
+      "at": "2026-12-20T14:10:37.176Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -10811,7 +11216,7 @@
       "account_id": "X-003",
       "action": "update",
       "actor": "qa-engineer",
-      "at": "2026-12-19T13:56:10.895Z",
+      "at": "2026-12-20T14:10:37.176Z",
       "detail": "fields changed: connection_status: \"pending\" -> \"connected\""
     },
     {
@@ -13772,6 +14177,126 @@
       "action": "health_check",
       "actor": "healthcheck",
       "at": "2026-12-19T13:56:11.208Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 415,
+      "account_id": "FB-001",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.579Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 416,
+      "account_id": "FB-002",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.580Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 417,
+      "account_id": "FB-003",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.580Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 418,
+      "account_id": "IG-001",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.581Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 419,
+      "account_id": "IG-002",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.581Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 420,
+      "account_id": "IG-003",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.581Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 421,
+      "account_id": "LI-001",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.581Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 422,
+      "account_id": "LI-002",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.581Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 423,
+      "account_id": "LI-003",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.581Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 424,
+      "account_id": "TT-001",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.582Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 425,
+      "account_id": "TT-002",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.582Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 426,
+      "account_id": "TT-003",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.582Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 427,
+      "account_id": "X-001",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.582Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 428,
+      "account_id": "X-002",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.582Z",
+      "detail": "healthy"
+    },
+    {
+      "id": 429,
+      "account_id": "X-003",
+      "action": "health_check",
+      "actor": "healthcheck",
+      "at": "2026-12-20T14:10:37.583Z",
       "detail": "healthy"
     }
   ]
